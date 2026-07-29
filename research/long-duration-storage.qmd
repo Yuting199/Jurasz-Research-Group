@@ -1,0 +1,28 @@
+---
+title: "Long-Duration Energy Storage"
+description: "Assessing the role of storage duration, operation and system context in resilient renewable-energy systems."
+---
+
+<p class="eyebrow">Research theme 04</p>
+
+# Long-Duration Energy Storage
+
+## Research question
+
+What role can long-duration storage play when renewable-resource variability extends beyond daily balancing?
+
+## Why it matters
+
+Storage is not a single technology or a universal answer. Its contribution depends on duration, availability, efficiency, cost, operational strategy and interaction with other sources of flexibility.
+
+## Methods
+
+- Duration-sensitive system modelling
+- Seasonal and multi-period balancing analysis
+- Technology comparison and scenario design
+- Reliability, resilience and cost assessment
+
+## Current work
+
+PLACEHOLDER — add approved research activities and representative outputs before publication.
+

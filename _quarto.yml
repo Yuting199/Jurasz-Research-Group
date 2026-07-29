@@ -1,0 +1,54 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - "*.qmd"
+    - "research/**/*.qmd"
+    - "projects/**/*.qmd"
+    - "people/**/*.qmd"
+    - "!templates/**"
+
+website:
+  title: "Jurasz Research Group"
+  site-url: "https://USERNAME.github.io/REPOSITORY"
+  description: "Research on renewable energy complementarity, resilience and storage."
+  favicon: "assets/figures/group-mark.svg"
+  navbar:
+    pinned: true
+    logo: "assets/figures/group-mark.svg"
+    logo-alt: "Jurasz Research Group"
+    left:
+      - text: "Research"
+        href: research/index.qmd
+      - text: "Projects & Impact"
+        href: projects/index.qmd
+      - text: "People"
+        href: people/index.qmd
+      - text: "Publications"
+        href: publications.qmd
+      - text: "Join & Contact"
+        href: join.qmd
+  page-footer:
+    left: "© Jurasz Research Group"
+    center: "Wrocław University of Science and Technology"
+    right: "Built with Quarto"
+  search:
+    location: navbar
+    type: overlay
+  open-graph: true
+  twitter-card: true
+
+format:
+  html:
+    title-block: false
+    theme:
+      - cosmo
+      - styles.scss
+    toc: true
+    toc-location: right
+    smooth-scroll: true
+    anchor-sections: true
+    link-external-newwindow: true
+    include-in-header:
+      text: |
+        <meta name="theme-color" content="#122436">

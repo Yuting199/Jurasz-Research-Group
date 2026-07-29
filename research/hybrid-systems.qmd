@@ -1,0 +1,28 @@
+---
+title: "Hybrid Energy System Planning & Operation"
+description: "Combining resources, flexibility and operational strategies to support reliable low-carbon energy systems."
+---
+
+<p class="eyebrow">Research theme 03</p>
+
+# Hybrid Energy System Planning & Operation
+
+## Research question
+
+How should complementary resources, grid connections, storage and operational choices be combined for robust system performance?
+
+## Why it matters
+
+Hybrid systems can reduce variability and improve the use of infrastructure, but their value depends on local resources, demand profiles, constraints and operational rules.
+
+## Methods
+
+- Capacity-expansion and operational optimisation
+- Hybrid resource and technology assessment
+- Dispatch and flexibility analysis
+- Multi-objective decision support
+
+## Current work
+
+PLACEHOLDER — add approved examples of systems, partners and findings before publication.
+

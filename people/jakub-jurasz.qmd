@@ -1,0 +1,80 @@
+---
+title: "Jakub Jurasz"
+description: "Principal Investigator · Associate Professor · Renewable energy complementarity, energy droughts and storage"
+image: "../assets/people/jakub-jurasz.png"
+---
+
+::: {.profile-hero}
+![Jakub Jurasz outdoors in a mountain landscape.](../assets/people/jakub-jurasz.png){fig-alt="Jakub Jurasz outdoors in a mountain landscape."}
+
+::: {.profile-hero-copy}
+<p class="eyebrow">Principal Investigator · Associate Professor</p>
+
+# Jakub Jurasz
+
+Renewable energy complementarity, energy droughts, hybrid systems and storage.
+:::
+:::
+
+## Biography
+
+Jakub Jurasz is an Associate Professor at Wrocław University of Science and Technology and Principal Investigator of the Jurasz Research Group. His research examines how variable renewable resources can be integrated into reliable energy systems, with particular emphasis on temporal and spatial complementarity, energy droughts, hybrid renewable systems, hydropower and energy storage. He combines energy-system simulation and optimisation with time-series and GIS-based spatial analysis to translate weather variability into planning and operational decisions.
+
+Alongside his university research, Jakub contributes energy-system and integrated-assessment-model analysis at Quantified Carbon. He serves as Managing Editor of the *Journal of Energy Storage*.
+
+## Research interests
+
+- Renewable energy complementarity
+- Energy droughts across local, national and global scales
+- Simulation and optimisation of hybrid renewable-energy systems
+- Hydropower, pumped storage and long-duration energy storage
+- Spatio-temporal analysis of renewable generation and climate-driven uncertainty
+- GIS-supported multi-criteria energy-system analysis
+
+## Current research
+
+### Renewable energy complementarity
+
+The group studies how wind, solar and hydropower resources interact across time and space, and how those relationships can inform the design and operation of energy systems at different scales.
+
+### Energy droughts
+
+Current work examines periods of prolonged or compound renewable-resource scarcity, including their definition, severity, spatial extent and consequences for system resilience. This includes developing metrics and exploring how climate change may alter the spatio-temporal characteristics of renewable generation.
+
+## Methods and tools
+
+- Energy-system simulation, optimisation and scenario analysis
+- Time-series and spatio-temporal analysis
+- Matlab and GIS-based spatial analysis
+- Hybrid-system sizing and operational modelling
+- Multi-criteria assessment and integrated energy-system analysis
+
+## Selected roles
+
+::: {.role-list}
+::: {.role-item}
+**Wrocław University of Science and Technology**  
+Associate Professor, Faculty of Environmental Engineering
+:::
+
+::: {.role-item}
+**Journal of Energy Storage**  
+Managing Editor
+:::
+
+::: {.role-item}
+**Quantified Carbon**  
+Energy-systems project analysis and integrated assessment model analysis
+:::
+:::
+
+## Professional links
+
+::: {.profile-links}
+[Email](mailto:jakub.jurasz@pwr.edu.pl){.button .button-primary}
+[ORCID](https://orcid.org/0000-0001-9576-7877){.button .button-quiet}
+[Google Scholar](https://scholar.google.com/citations?user=BZWrq44AAAAJ&hl=en){.button .button-quiet}
+[ResearchGate](https://www.researchgate.net/profile/Jakub-Jurasz){.button .button-quiet}
+[Quantified Carbon](https://www.quantifiedcarbon.com/our-team){.button .button-quiet}
+[Journal role](https://www.sciencedirect.com/journal/journal-of-energy-storage/about/editorial-board){.button .button-quiet}
+:::

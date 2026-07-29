@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 680" role="img" aria-labelledby="title desc">
+  <title id="title">Energy-system variability illustration</title>
+  <desc id="desc">Layered curves, dots and a storage rectangle representing renewable resources, time and flexibility.</desc>
+  <rect width="960" height="680" rx="28" fill="#e9e6df"/>
+  <g stroke="#122436" stroke-width="1" opacity=".16">
+    <path d="M80 112h800M80 224h800M80 336h800M80 448h800M80 560h800"/>
+    <path d="M160 72v536M320 72v536M480 72v536M640 72v536M800 72v536"/>
+  </g>
+  <path d="M80 388c75-26 92-159 175-154 75 5 82 144 163 118 89-29 88-196 184-193 86 3 96 180 179 110 35-29 59-94 99-110" fill="none" stroke="#122436" stroke-linecap="round" stroke-width="13"/>
+  <path d="M80 468c50 4 94-11 130-47 52-53 93-76 147-40 60 41 90 86 157 57 58-25 98-116 162-73 77 52 110 42 204-48" fill="none" stroke="#5f7c70" stroke-linecap="round" stroke-width="12"/>
+  <path d="M80 287c48 31 77 24 112-11 48-48 82-61 124-24 42 37 71 43 109 17 63-43 86-77 144-46 57 30 97 47 142 3 53-52 91-65 169-22" fill="none" stroke="#e63946" stroke-linecap="round" stroke-width="9"/>
+  <g fill="#122436">
+    <circle cx="255" cy="234" r="10"/><circle cx="418" cy="352" r="10"/><circle cx="602" cy="159" r="10"/><circle cx="781" cy="269" r="10"/>
+  </g>
+  <g transform="translate(710 452)">
+    <rect width="116" height="126" rx="11" fill="#122436"/>
+    <rect x="26" y="25" width="64" height="76" rx="4" fill="#e9e6df"/>
+    <path d="M116 36h14M116 90h14" stroke="#122436" stroke-linecap="round" stroke-width="9"/>
+    <path d="M45 57h26M58 44v26" stroke="#e63946" stroke-linecap="round" stroke-width="7"/>
+  </g>
+  <text x="80" y="634" fill="#122436" font-family="Arial, sans-serif" font-size="20" letter-spacing="3">TIME · SPACE · STORAGE</text>
+</svg>
+

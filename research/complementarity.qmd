@@ -1,0 +1,32 @@
+---
+title: "Renewable Energy Complementarity"
+description: "How temporal and spatial diversity in renewable resources can support more reliable energy systems."
+---
+
+<p class="eyebrow">Research theme 01</p>
+
+# Renewable Energy Complementarity
+
+## Research question
+
+How can the temporal and spatial relationships between renewable resources be measured and used to improve energy-system design?
+
+## Why it matters
+
+Renewable resources do not vary independently. Understanding when wind, solar, hydro and other resources reinforce or offset one another is essential for estimating reliability, flexibility needs and the value of hybrid systems.
+
+## Methods
+
+- Time-series analysis across multiple temporal scales
+- Spatial and spatio-temporal complementarity metrics
+- Resource assessment and uncertainty characterisation
+- Energy-system modelling and scenario comparison
+
+## Current work
+
+PLACEHOLDER — add the group’s approved current work, study regions and representative outputs before publication.
+
+## Related people and projects
+
+Link approved member profiles, projects and publications here once their content has been reviewed.
+

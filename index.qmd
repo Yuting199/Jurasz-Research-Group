@@ -1,0 +1,108 @@
+---
+title: "Jurasz Research Group"
+description: "Designing resilient renewable energy systems across time, space and storage."
+page-layout: full
+toc: false
+---
+
+::: {.hero-shell}
+::: {.hero-copy}
+<p class="eyebrow">Wrocław University of Science and Technology</p>
+
+# Designing resilient renewable energy systems across time, space and storage.
+
+We study how renewable energy complementarity, energy droughts, hybrid-system design and long-duration storage shape reliable low-carbon energy systems.
+
+<div class="hero-actions">
+  <a class="button button-primary" href="research/index.qmd">Explore our research</a>
+  <a class="button button-quiet" href="join.qmd">Join or collaborate</a>
+</div>
+:::
+
+::: {.hero-visual}
+![](assets/figures/energy-system-landscape.svg){fig-alt="Layered data curves and a storage motif representing renewable energy variability and resilience."}
+:::
+:::
+
+::: {.section-intro}
+<p class="eyebrow">Research focus</p>
+
+## From variable weather to robust system decisions
+
+Our work connects climate and resource variability with the planning, design and operation of resilient energy systems.
+:::
+
+::: {.theme-grid}
+::: {.theme-card}
+<p class="theme-number">01</p>
+
+### [Renewable energy complementarity](research/complementarity.qmd)
+
+Understanding when and where renewable resources support one another.
+:::
+
+::: {.theme-card}
+<p class="theme-number">02</p>
+
+### [Energy droughts & climate variability](research/energy-droughts.qmd)
+
+Characterising compound resource shortfalls and their implications for reliability.
+:::
+
+::: {.theme-card}
+<p class="theme-number">03</p>
+
+### [Hybrid energy systems](research/hybrid-systems.qmd)
+
+Designing systems that combine resources, networks, flexibility and storage.
+:::
+
+::: {.theme-card}
+<p class="theme-number">04</p>
+
+### [Long-duration storage](research/long-duration-storage.qmd)
+
+Examining how storage duration and operation shape resilient transitions.
+:::
+:::
+
+::: {.feature-panel}
+::: {.feature-panel-copy}
+<p class="eyebrow">A systems perspective</p>
+
+## Variability is not a side condition.
+
+It is a design input. We work across time scales, spatial scales and technology choices to make low-carbon systems more reliable, transparent and useful in practice.
+
+[Read about the group's approach](research/index.qmd){.text-link}
+:::
+
+::: {.feature-panel-note}
+<p class="note-label">Core questions</p>
+
+- How do renewable resources complement each other?
+- When do energy droughts matter most?
+- Which combinations of technologies improve resilience?
+- What role can long-duration storage play?
+:::
+:::
+
+::: {.section-intro .section-intro--compact}
+<p class="eyebrow">People</p>
+
+## Led by Jakub Jurasz at Wrocław University of Science and Technology
+
+The group connects renewable-energy research with energy-system simulation, optimisation and spatial analysis. Jakub Jurasz is also Managing Editor of the *Journal of Energy Storage*.
+
+[Meet the group](people/index.qmd){.text-link} · [View Jakub's profile](people/jakub-jurasz.qmd){.text-link}
+:::
+
+::: {.contact-band}
+<div>
+<p class="eyebrow">Work with us</p>
+
+<h2>Interested in research collaboration or future postdoctoral opportunities?</h2>
+</div>
+
+<a class="button button-primary" href="join.qmd">Join & contact</a>
+:::

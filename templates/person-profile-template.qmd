@@ -1,0 +1,38 @@
+---
+title: "Full name"
+description: "Position · One-line research description"
+image: "../assets/figures/profile-placeholder.svg"
+---
+
+<!-- Copy this file to people/ and rename it using lowercase hyphenated words. -->
+
+::: {.profile-hero}
+![Describe the approved portrait in meaningful terms.](../assets/figures/profile-placeholder.svg){fig-alt="PLACEHOLDER — describe the person’s portrait."}
+
+::: {.profile-hero-copy}
+<p class="eyebrow">Position</p>
+
+# Full name
+
+One-line research description.
+:::
+:::
+
+## Biography
+
+Add an approved 100–150 word biography.
+
+## Research interests
+
+- Interest one
+- Interest two
+- Interest three
+
+## Current research
+
+Describe the current research question, contribution and methods.
+
+## Professional links
+
+Add only approved email, ORCID, Google Scholar, LinkedIn, personal website and CV links.
+

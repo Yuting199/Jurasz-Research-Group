@@ -1,0 +1,50 @@
+---
+title: "Research"
+description: "Research themes in renewable energy complementarity, climate variability, hybrid systems and storage."
+page-layout: full
+toc: false
+listing:
+  contents:
+    - complementarity.qmd
+    - energy-droughts.qmd
+    - hybrid-systems.qmd
+    - long-duration-storage.qmd
+  type: grid
+  sort: "title"
+  fields: [title, description]
+---
+
+<p class="eyebrow">Research</p>
+
+# Energy systems that remain reliable under variability
+
+Our research asks how weather-driven variability, complementary resources and flexible technologies can be understood together in the transition to low-carbon energy systems.
+
+::: {.principles-grid}
+::: {.principle}
+<span>01</span>
+
+### Time
+
+We investigate hourly, seasonal and multi-year patterns rather than relying on average conditions alone.
+:::
+
+::: {.principle}
+<span>02</span>
+
+### Space
+
+We study resource diversity, geographical correlation and system connections across locations.
+:::
+
+::: {.principle}
+<span>03</span>
+
+### Decisions
+
+We translate resource evidence into choices about planning, operation, flexibility and storage.
+:::
+:::
+
+## Research themes
+

@@ -1,0 +1,49 @@
+---
+title: "Join & Contact"
+description: "Opportunities and contact guidance for the Jurasz Research Group."
+page-layout: full
+toc: false
+---
+
+<p class="eyebrow">Join & contact</p>
+
+# Work with the Jurasz Research Group
+
+We welcome research and collaboration enquiries connected with renewable-energy systems, climate variability and storage. Initial conversations and recruitment interviews are normally held online.
+
+::: {.join-grid}
+::: {.join-card}
+### Postdoctoral researchers
+
+There is no current postdoctoral vacancy. One position is anticipated around 2028, subject to funding and formal approval. Prospective applicants may monitor this page for confirmed information.
+:::
+
+::: {.join-card}
+### Collaborators
+
+Please briefly describe the question, context, desired form of collaboration and relevant timeline.
+:::
+:::
+
+## Current opportunities
+
+**PhD positions:** The group's current supervision capacity is full, and no new PhD researchers are being recruited at this time.
+
+**Postdoctoral positions:** No position is currently open. The group anticipates that one postdoctoral opportunity may become available around 2028, subject to funding and formal approval.
+
+## How to enquire
+
+For research collaboration or future postdoctoral enquiries, contact [jakub.jurasz@pwr.edu.pl](mailto:jakub.jurasz@pwr.edu.pl). Please include a concise description of your research background, the topic you would like to discuss and a CV where relevant.
+
+Initial discussions and interviews are normally conducted online.
+
+## Location
+
+**Wrocław University of Science and Technology**  
+Faculty of Environmental Engineering  
+Wybrzeże Wyspiańskiego 27  
+50-370 Wrocław, Poland
+
+## Collaboration
+
+We are interested in work that connects rigorous resource and systems analysis with meaningful planning, policy, engineering or institutional questions.

@@ -1,0 +1,42 @@
+---
+title: "Projects & Impact"
+description: "Research projects and pathways from scientific insight to practical energy-system decisions."
+page-layout: full
+toc: false
+listing:
+  contents:
+    - illustrative-project.qmd
+  type: grid
+  fields: [title, description]
+---
+
+<p class="eyebrow">Projects & impact</p>
+
+# Rigorous research, connected to decisions
+
+We aim to make variability, complementarity and flexibility visible in the choices that shape low-carbon energy systems.
+
+::: {.impact-grid}
+::: {.impact-item}
+### Scientific contribution
+
+Clear concepts, methods and evidence for understanding variable renewable resources.
+:::
+
+::: {.impact-item}
+### Planning relevance
+
+Decision-ready insights for system planning, technology portfolios and reliability assessment.
+:::
+
+::: {.impact-item}
+### Research capability
+
+Open, reproducible research practices and the training of future energy-system researchers.
+:::
+:::
+
+## Project portfolio
+
+The project portfolio below is intentionally an illustrative template. Confirm project names, dates, funders, partners and public-facing findings before launch.
+

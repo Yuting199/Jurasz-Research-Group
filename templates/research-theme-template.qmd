@@ -1,0 +1,33 @@
+---
+title: "Research theme"
+description: "One-sentence description of the theme."
+---
+
+<!-- Copy this file to research/ and rename it using lowercase hyphenated words. -->
+
+<p class="eyebrow">Research theme</p>
+
+# Research theme
+
+## Research question
+
+State the core question.
+
+## Why it matters
+
+Explain its energy-system relevance in language accessible to researchers and collaborators.
+
+## Methods
+
+- Method one
+- Method two
+- Method three
+
+## Current work
+
+Summarise approved work in progress and representative outputs.
+
+## Related people, projects and publications
+
+Link only reviewed content.
+

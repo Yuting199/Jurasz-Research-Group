@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 560" role="img" aria-labelledby="title desc">
+  <title id="title">Portrait placeholder</title>
+  <desc id="desc">A neutral monogram placeholder awaiting an approved portrait.</desc>
+  <rect width="480" height="560" fill="#e9e6df"/>
+  <path d="M0 422c77-38 130-37 194-3 59 32 115 23 177-33 38-34 75-41 109-29v203H0Z" fill="#c9d5cf"/>
+  <circle cx="240" cy="196" r="90" fill="#b8c4be"/>
+  <path d="M82 548c17-123 86-188 158-188s141 65 158 188" fill="#122436"/>
+  <text x="240" y="225" text-anchor="middle" fill="#122436" font-family="Georgia, serif" font-size="72" font-weight="700">JJ</text>
+</svg>
+

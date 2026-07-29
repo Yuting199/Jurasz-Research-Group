@@ -1,0 +1,28 @@
+---
+title: "Energy Droughts & Climate Variability"
+description: "Understanding compound renewable-resource shortfalls and their consequences for energy security."
+---
+
+<p class="eyebrow">Research theme 02</p>
+
+# Energy Droughts & Climate Variability
+
+## Research question
+
+When do prolonged or compound renewable-resource shortfalls become consequential for energy-system reliability?
+
+## Why it matters
+
+As variable renewables take a larger role in electricity systems, rare but persistent weather conditions can become important design cases. Their timing, duration and spatial extent matter as much as their average intensity.
+
+## Methods
+
+- Event definition and severity analysis
+- Multi-year and climate-informed resource assessment
+- Compound-event and correlation analysis
+- Reliability and resilience stress testing
+
+## Current work
+
+PLACEHOLDER — add approved case studies, datasets and findings before publication.
+

@@ -1,0 +1,36 @@
+---
+title: "Project title"
+description: "One-sentence description of the project’s research purpose."
+---
+
+<!-- Copy this file to projects/ and rename it using lowercase hyphenated words. -->
+
+<p class="eyebrow">Project</p>
+
+# Project title
+
+::: {.project-facts}
+| | |
+|---|---|
+| **Dates** | Add dates |
+| **Funding** | Add funder |
+| **Partners** | Add partners |
+| **Research area** | Add area |
+:::
+
+## The problem
+
+State the specific problem and why it matters.
+
+## Our approach
+
+Describe methods, data and research design.
+
+## Contribution and practical relevance
+
+Separate scientific contribution from practical relevance. Avoid claims that cannot be supported.
+
+## People and outputs
+
+Add approved people, related publications, data, code and rights-cleared visuals.
+

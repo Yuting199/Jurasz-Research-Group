@@ -1,0 +1,34 @@
+---
+title: "Illustrative project page — replace before publication"
+description: "A structured project-page example for documenting research questions, methods, relevance and outputs."
+---
+
+<p class="eyebrow">Project template</p>
+
+# Illustrative project page
+
+::: {.project-facts}
+| | |
+|---|---|
+| **Dates** | PLACEHOLDER |
+| **Funding** | PLACEHOLDER |
+| **Partners** | PLACEHOLDER |
+| **Research area** | PLACEHOLDER |
+:::
+
+## The problem
+
+PLACEHOLDER — state the concrete energy-system problem this project addresses.
+
+## Our approach
+
+PLACEHOLDER — describe the data, methods, scenarios and collaboration model in plain language.
+
+## Contribution and practical relevance
+
+PLACEHOLDER — distinguish scientific contribution, planning relevance, software/data outputs and policy or industry relevance. Avoid unsupported impact claims.
+
+## People and outputs
+
+PLACEHOLDER — add approved people, publications, datasets, code repositories and rights-cleared figures.
+

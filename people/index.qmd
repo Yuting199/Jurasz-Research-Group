@@ -1,0 +1,29 @@
+---
+title: "People"
+description: "People of the Jurasz Research Group."
+page-layout: full
+toc: false
+listing:
+  contents:
+    - jakub-jurasz.qmd
+  type: grid
+  fields: [image, title, description]
+---
+
+<p class="eyebrow">People</p>
+
+# A group for careful, collaborative energy-system research
+
+Based at Wrocław University of Science and Technology, the Jurasz Research Group brings together researchers working on renewable-energy variability, complementarity, resilience and storage.
+
+## Principal Investigator
+
+## Research group
+
+The remaining member profiles will be added once biography, photo, links and publication permissions have been checked by each member.
+
+## Join the group
+
+We welcome enquiries from prospective researchers and collaborators whose interests connect with the group’s research areas.
+
+[See opportunities and contact guidance](../join.qmd){.button .button-primary}
