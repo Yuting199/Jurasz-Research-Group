@@ -2,6 +2,7 @@
 title: "Publications"
 description: "Publications of the Jurasz Research Group."
 bibliography: publications.bib
+nocite: '@*'
 page-layout: full
 toc: false
 ---
@@ -10,18 +11,16 @@ toc: false
 
 # Research outputs
 
-The group’s publication list will be maintained from a reviewed BibTeX export. We will publish DOI links where available and will not use live citation counts or Google Scholar scraping.
+This reviewed bibliography currently contains publications associated with Yuting Cui’s profile. It will grow as further group records are verified. DOI links are provided where available; the website does not use live citation counts or Google Scholar scraping.
 
-::: {.publication-empty}
-## Publication list in preparation
+## Publications {.unnumbered}
 
-PLACEHOLDER — export the approved group bibliography from Zotero as `publications.bib`, replace the commented example in that file, and render the website. Do not add publisher PDFs unless distribution rights are clear.
+::: {#refs}
 :::
 
 ## Updating this page
 
 1. Export the reviewed group library or selected collection from Zotero as BibTeX.
-2. Replace `publications.bib` in the repository.
+2. Review and update `publications.bib` in the repository.
 3. Run `quarto render` and check author names, years, journals and DOI links.
 4. Add a small selection of approved papers to relevant people and project pages manually.
-

@@ -10,7 +10,7 @@ project:
 
 website:
   title: "Jurasz Research Group"
-  site-url: "https://USERNAME.github.io/REPOSITORY"
+  site-url: "https://yuting199.github.io/Jurasz-Research-Group/"
   description: "Research on renewable energy complementarity, resilience and storage."
   favicon: "assets/figures/group-mark.svg"
   navbar:

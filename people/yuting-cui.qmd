@@ -1,0 +1,101 @@
+---
+title: "Yuting Cui"
+description: "PhD Researcher (2024–2028) · Hydropower-based hybrid energy systems"
+image: "../assets/people/yuting-cui.jpg"
+---
+
+::: {.profile-hero}
+![](../assets/people/yuting-cui.jpg){fig-alt="Portrait of Yuting Cui."}
+
+::: {.profile-hero-copy}
+<p class="eyebrow">PhD Researcher · 2024–2028</p>
+
+# Yuting Cui
+
+Planning and optimisation of hydropower-based hybrid energy systems.
+:::
+:::
+
+## Biography
+
+Yuting Cui is a PhD Researcher in Environmental Engineering at Wrocław University of Science and Technology, supervised by Prof. Jakub Jurasz. His research focuses on the planning and optimisation of hydropower-based hybrid energy systems, particularly the capacity configuration and operation of hydro–wind–photovoltaic–storage systems.
+
+His work combines mixed-integer linear programming, heuristic methods and long-term time-series analysis to examine renewable-energy integration, curtailment, system reliability and the trade-offs among technical, economic and environmental objectives. A particular focus is the role of pumped-storage hydropower under long-term weather variability and energy-drought conditions.
+
+## Research interests
+
+- Capacity planning and operation of hydro–wind–photovoltaic–storage systems
+- Pumped-storage hydropower and renewable-energy integration
+- Long-term weather variability and energy droughts
+- Techno-economic-environmental evaluation
+- Renewable curtailment, reliability and system flexibility
+- Energy-system transitions in Poland and China
+
+## Doctoral research
+
+**Thesis:** *Capacity configuration of hydropower-based hybrid energy systems and techno-economic evaluation*
+
+The doctoral project investigates how hydropower, variable renewable generation and storage can be configured and operated as integrated systems. It develops planning frameworks that connect resource variability with capacity decisions, operational performance and multi-objective evaluation.
+
+## Methods and tools
+
+- Python, Gurobi and PyPSA
+- Mixed-integer linear programming
+- Heuristic and multi-objective optimisation
+- Time-series and scenario analysis
+- Capacity sizing and operational modelling
+- Techno-economic-environmental assessment
+
+## Education
+
+::: {.role-list}
+::: {.role-item}
+**Wrocław University of Science and Technology**  
+PhD Researcher in Environmental Engineering, 2024–2028
+:::
+
+::: {.role-item}
+**Zhengzhou University**  
+Master’s degree in Environment and Water Conservancy, 2021–2024
+:::
+
+::: {.role-item}
+**North China University of Water Resources and Electric Power**  
+Bachelor’s degree in Water Conservancy, 2017–2021
+:::
+:::
+
+## Research project
+
+### PEN@Hydropower
+
+In 2026, Yuting was a Short-Term Scientific Mission grantee in Working Group 4 of COST Action CA21104, the Pan-European Network for Sustainable Hydropower (PEN@Hydropower). The project developed a techno-economic planning framework for a wind–photovoltaic–pumped-hydropower-storage system on Sifnos, integrating long-term wind and solar energy-drought assessment, storage-sizing sensitivity, electricity cost, curtailment and reliability.
+
+## Selected publications
+
+1. Zhang W, Huang H, Su C, Wang P, Kong Y, Cui Y. Water–sediment multi-objective synergetic scheduling of reservoirs considering reservoir–river coupling: a case study of the middle and lower Yellow River. *Environmental Modelling & Software*. 2026;202:106987. [https://doi.org/10.1016/j.envsoft.2026.106987](https://doi.org/10.1016/j.envsoft.2026.106987).
+
+2. Yang Y, Su C, Tan Q, Han S, Zhang R, Cui Y. Short-term optimal scheduling of a cascade hydropower-wind-photovoltaic-concentrated solar power hybrid power system considering dynamic frequency security constraints and flexible load response. *Energy Conversion and Management*. 2026;347:120560. [https://doi.org/10.1016/j.enconman.2025.120560](https://doi.org/10.1016/j.enconman.2025.120560).
+
+3. Cui Y, Jurasz J, Ming B, Su C, Canales FA. Review of sizing methodologies for hydropower-based hybrid energy systems: a techno-economic perspective. *Renewable and Sustainable Energy Reviews*. 2026;232:116778. [https://doi.org/10.1016/j.rser.2026.116778](https://doi.org/10.1016/j.rser.2026.116778).
+
+4. Cui Y, Jurasz J. Trade-offs between techno-economic-environmental goals in the capacity configuration of an off-grid hybrid energy system considering long-term weather variability. *Energy Conversion and Management*. 2026;361:121578. [https://doi.org/10.1016/j.enconman.2026.121578](https://doi.org/10.1016/j.enconman.2026.121578).
+
+5. Cui Y, Su C, Yuan W, Lu L, Jurasz J. Capacity configuration of cascaded hydro-wind-photovoltaic complementary systems considering comprehensive benefits based on a synergetic-orderly framework. *Energy Conversion and Management*. 2024;319:118916. [https://doi.org/10.1016/j.enconman.2024.118916](https://doi.org/10.1016/j.enconman.2024.118916).
+
+## Academic service
+
+Yuting has reviewed manuscripts for the *Journal of Energy Storage*, *Energy Conversion and Management*, *Renewable Energy* and *Smart Energy*, and has served as a conference reviewer for the 26th EEEIC and 10th I&CPS Europe.
+
+## Professional links
+
+::: {.profile-links}
+[Email](mailto:yuting.cui@pwr.edu.pl){.button .button-primary}
+[ORCID](https://orcid.org/0009-0007-7501-9565){.button .button-quiet}
+[Google Scholar](https://scholar.google.com/citations?hl=en&user=po-R9v0AAAAJ){.button .button-quiet}
+[ResearchGate](https://www.researchgate.net/profile/Yuting-Cui-9){.button .button-quiet}
+:::
+
+::: {.opportunity-note}
+**Open to research collaboration** and to future postdoctoral or industry opportunities related to energy-system planning, renewable integration and hydropower-based hybrid systems.
+:::

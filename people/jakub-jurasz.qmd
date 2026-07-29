@@ -5,7 +5,7 @@ image: "../assets/people/jakub-jurasz.png"
 ---
 
 ::: {.profile-hero}
-![Jakub Jurasz outdoors in a mountain landscape.](../assets/people/jakub-jurasz.png){fig-alt="Jakub Jurasz outdoors in a mountain landscape."}
+![](../assets/people/jakub-jurasz.png){fig-alt="Jakub Jurasz outdoors in a mountain landscape."}
 
 ::: {.profile-hero-copy}
 <p class="eyebrow">Principal Investigator · Associate Professor</p>

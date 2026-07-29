@@ -6,6 +6,7 @@ toc: false
 listing:
   contents:
     - jakub-jurasz.qmd
+    - yuting-cui.qmd
   type: grid
   fields: [image, title, description]
 ---
@@ -20,7 +21,7 @@ Based at Wrocław University of Science and Technology, the Jurasz Research Grou
 
 ## Research group
 
-The remaining member profiles will be added once biography, photo, links and publication permissions have been checked by each member.
+Additional member profiles will be added once biography, photo, links and publication permissions have been checked by each member.
 
 ## Join the group
 
