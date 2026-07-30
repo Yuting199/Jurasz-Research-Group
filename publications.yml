@@ -1,0 +1,314 @@
+- id: jurasz-2025-onshore
+  title: "On-shore wind power potential in Poland: A GIS-based analysis of distance regulations"
+  author: "Jurasz J, Dąbek PB, Bochenek B, Ostraszewski M."
+  journal: "Energy Conversion and Management: X"
+  year: 2025
+  volume: 28
+  pages: "101370"
+  doi: "10.1016/j.ecmx.2025.101370"
+  href: "https://doi.org/10.1016/j.ecmx.2025.101370"
+  selected: true
+  selected-rank: 1
+  latest: false
+  latest-rank: 99
+  categories: [Wind energy, Techno-economics]
+
+- id: jurasz-2025-small-wind
+  title: "Energy potential and economic viability of small-scale wind turbines"
+  author: "Jurasz J, Bochenek B, Wieczorek J, Jaczewski A, Kies A, Figurski M."
+  journal: "Energy"
+  year: 2025
+  volume: 322
+  pages: "135608"
+  doi: "10.1016/j.energy.2025.135608"
+  href: "https://doi.org/10.1016/j.energy.2025.135608"
+  selected: true
+  selected-rank: 2
+  latest: false
+  latest-rank: 99
+  categories: [Wind energy, Techno-economics]
+
+- id: kapica-2024-climate-droughts
+  title: "The potential impact of climate change on European renewable energy droughts"
+  author: "Kapica J, Jurasz J, Canales FA, Bloomfield H, Guezgouz M, De Felice M, Kobus Z."
+  journal: "Renewable and Sustainable Energy Reviews"
+  year: 2024
+  volume: 189
+  pages: "114011"
+  doi: "10.1016/j.rser.2023.114011"
+  href: "https://doi.org/10.1016/j.rser.2023.114011"
+  selected: true
+  selected-rank: 3
+  latest: false
+  latest-rank: 99
+  categories: [Energy droughts, Climate variability]
+
+- id: jurasz-2024-north-africa
+  title: "Complementarity of wind and solar power in North Africa: Potential for alleviating energy droughts and impacts of the North Atlantic Oscillation"
+  author: "Jurasz J, Guezgouz M, Campana PE, Kaźmierczak B, Kuriqi A, Bloomfield H, Hingray B, Canales FA, Hunt JD, Sterl S, Elkadeem MR."
+  journal: "Renewable and Sustainable Energy Reviews"
+  year: 2024
+  volume: 191
+  pages: "114181"
+  doi: "10.1016/j.rser.2023.114181"
+  href: "https://doi.org/10.1016/j.rser.2023.114181"
+  selected: true
+  selected-rank: 4
+  latest: false
+  latest-rank: 99
+  categories: [Complementarity, Energy droughts, Climate variability]
+
+- id: kapica-2021-global-atlas
+  title: "Global atlas of solar and wind resources temporal complementarity"
+  author: "Kapica J, Canales FA, Jurasz J."
+  journal: "Energy Conversion and Management"
+  year: 2021
+  volume: 246
+  pages: "114692"
+  doi: "10.1016/j.enconman.2021.114692"
+  href: "https://doi.org/10.1016/j.enconman.2021.114692"
+  selected: true
+  selected-rank: 5
+  latest: false
+  latest-rank: 99
+  categories: [Complementarity]
+
+- id: jurasz-2020-city
+  title: "Can a city reach energy self-sufficiency by means of rooftop photovoltaics? Case study from Poland"
+  author: "Jurasz JK, Dąbek PB, Campana PE."
+  journal: "Journal of Cleaner Production"
+  year: 2020
+  volume: 245
+  pages: "118813"
+  doi: "10.1016/j.jclepro.2019.118813"
+  href: "https://doi.org/10.1016/j.jclepro.2019.118813"
+  selected: true
+  selected-rank: 6
+  latest: false
+  latest-rank: 99
+  categories: [Solar energy, Techno-economics]
+
+- id: jurasz-2020-review
+  title: "A review on the complementarity of renewable energy sources: Concept, metrics, application and future research directions"
+  author: "Jurasz J, Canales FA, Kies A, Guezgouz M, Beluco A."
+  journal: "Solar Energy"
+  year: 2020
+  volume: 195
+  pages: "703–724"
+  doi: "10.1016/j.solener.2019.11.087"
+  href: "https://doi.org/10.1016/j.solener.2019.11.087"
+  selected: true
+  selected-rank: 7
+  latest: false
+  latest-rank: 99
+  categories: [Complementarity]
+
+- id: jurasz-2018-integrating
+  title: "Integrating a wind- and solar-powered hybrid to the power system by coupling it with a hydroelectric power station with pumping installation"
+  author: "Jurasz J, Mikulik J, Krzywda M, Ciapała B, Janowski M."
+  journal: "Energy"
+  year: 2018
+  volume: 144
+  pages: "549–563"
+  doi: "10.1016/j.energy.2017.12.011"
+  href: "https://doi.org/10.1016/j.energy.2017.12.011"
+  selected: true
+  selected-rank: 8
+  latest: false
+  latest-rank: 99
+  categories: [Hybrid systems, Hydropower & storage, Complementarity]
+
+- id: jurasz-2018-lower-silesia
+  title: "Large scale complementary solar and wind energy sources coupled with pumped-storage hydroelectricity for Lower Silesia (Poland)"
+  author: "Jurasz J, Dąbek PB, Kaźmierczak B, Kies A, Wdowikowski M."
+  journal: "Energy"
+  year: 2018
+  volume: 161
+  pages: "183–192"
+  doi: "10.1016/j.energy.2018.07.085"
+  href: "https://doi.org/10.1016/j.energy.2018.07.085"
+  selected: true
+  selected-rank: 9
+  latest: false
+  latest-rank: 99
+  categories: [Complementarity, Hybrid systems, Hydropower & storage]
+
+- id: jurasz-2018-reliability
+  title: "The impact of complementarity on power supply reliability of small scale hybrid energy systems"
+  author: "Jurasz J, Beluco A, Canales FA."
+  journal: "Energy"
+  year: 2018
+  volume: 161
+  pages: "737–743"
+  doi: "10.1016/j.energy.2018.07.182"
+  href: "https://doi.org/10.1016/j.energy.2018.07.182"
+  selected: true
+  selected-rank: 10
+  latest: false
+  latest-rank: 99
+  categories: [Complementarity, Hybrid systems]
+
+- id: cui-2026-tradeoffs
+  title: "Trade-offs between techno-economic-environmental goals in the capacity configuration of an off-grid hybrid energy system considering long-term weather variability"
+  author: "Cui Y, Jurasz J."
+  journal: "Energy Conversion and Management"
+  year: 2026
+  volume: 361
+  pages: "121578"
+  doi: "10.1016/j.enconman.2026.121578"
+  href: "https://doi.org/10.1016/j.enconman.2026.121578"
+  selected: false
+  selected-rank: 99
+  latest: true
+  latest-rank: 1
+  categories: [Hybrid systems, Hydropower & storage, Techno-economics, Climate variability]
+
+- id: ostraszewski-2026-temporal-mismatch
+  title: "Temporal mismatch in the energy transition of post-lignite regions: Hydrological and geotechnical constraints for pumped hydropower energy storage in sedimentary opencast mines"
+  author: "Ostraszewski M, Kaźmierczak B, Jurasz J."
+  journal: "Applied Energy"
+  year: 2026
+  volume: 416
+  pages: "127952"
+  doi: "10.1016/j.apenergy.2026.127952"
+  href: "https://doi.org/10.1016/j.apenergy.2026.127952"
+  selected: false
+  selected-rank: 99
+  latest: true
+  latest-rank: 2
+  categories: [Hydropower & storage]
+
+- id: jonasson-2026-offshore
+  title: "Global techno-economic assessment of hybrid offshore wind, wave, and solar power"
+  author: "Jonasson E, Forsberg S, Jurasz J, Canales FA, Temiz I."
+  journal: "Applied Energy"
+  year: 2026
+  volume: 415
+  pages: "127880"
+  doi: "10.1016/j.apenergy.2026.127880"
+  href: "https://doi.org/10.1016/j.apenergy.2026.127880"
+  selected: false
+  selected-rank: 99
+  latest: true
+  latest-rank: 3
+  categories: [Hybrid systems, Complementarity, Techno-economics]
+
+- id: sun-2026-risk-aware
+  title: "Risk-aware day-ahead and real-time scheduling of wind-solar-pumped hydro storage hybrid energy systems based on two-stage stochastic programming"
+  author: "Sun J, Su C, Jurasz J."
+  journal: "Sustainable Energy, Grids and Networks"
+  year: 2026
+  volume: 46
+  pages: "102311"
+  doi: "10.1016/j.segan.2026.102311"
+  href: "https://doi.org/10.1016/j.segan.2026.102311"
+  selected: false
+  selected-rank: 99
+  latest: true
+  latest-rank: 4
+  categories: [Hybrid systems, Hydropower & storage, Energy flexibility]
+
+- id: cui-2026-sizing-review
+  title: "Review of sizing methodologies for hydropower-based hybrid energy systems: A techno-economic perspective"
+  author: "Cui Y, Jurasz J, Ming B, Su C, Canales FA."
+  journal: "Renewable and Sustainable Energy Reviews"
+  year: 2026
+  volume: 232
+  pages: "116778"
+  doi: "10.1016/j.rser.2026.116778"
+  href: "https://doi.org/10.1016/j.rser.2026.116778"
+  selected: false
+  selected-rank: 99
+  latest: true
+  latest-rank: 5
+  categories: [Hybrid systems, Hydropower & storage, Techno-economics]
+
+- id: su-2026-demand-flexibility
+  title: "Exploring demand side flexibility through aggregation of individual devices"
+  author: "Su C, Fachrizal R, Jurasz J, Avelin A, Li H."
+  journal: "Renewable and Sustainable Energy Reviews"
+  year: 2026
+  volume: 229
+  pages: "116655"
+  doi: "10.1016/j.rser.2025.116655"
+  href: "https://doi.org/10.1016/j.rser.2025.116655"
+  selected: false
+  selected-rank: 99
+  latest: true
+  latest-rank: 6
+  categories: [Energy flexibility]
+
+- id: li-2026-thermal-electric
+  title: "Thermal-electric performance analysis of a novel solar-air hybrid microchannel PV/T heat pump system for alpine and high-altitude regions"
+  author: "Li J, Ha X, Liu S, Wan Z, Wang Z, Ostraszewski M, Jurasz J, Zheng W."
+  journal: "Energy"
+  year: 2026
+  volume: 351
+  pages: "140759"
+  doi: "10.1016/j.energy.2026.140759"
+  href: "https://doi.org/10.1016/j.energy.2026.140759"
+  selected: false
+  selected-rank: 99
+  latest: true
+  latest-rank: 7
+  categories: [Hybrid systems, Solar energy]
+
+- id: cox-2026-nordics
+  title: "Strategic capacity expansion planning in hydro-dominated power systems: Insights from the Nordics"
+  author: "Cox DM, Damasceno DR, Hagsten J, Hellesen C, Hjelmeland M, Jurasz J, et al."
+  journal: "Energy"
+  year: 2026
+  volume: 344
+  pages: "139771"
+  doi: "10.1016/j.energy.2025.139771"
+  href: "https://doi.org/10.1016/j.energy.2025.139771"
+  selected: false
+  selected-rank: 99
+  latest: true
+  latest-rank: 8
+  categories: [Hydropower & storage, Techno-economics]
+
+- id: yang-2026-short-term
+  title: "Short-term optimal scheduling of a cascade hydropower-wind-photovoltaic-concentrated solar power hybrid power system considering dynamic frequency security constraints and flexible load response"
+  author: "Yang Y, Su C, Tan Q, Han S, Zhang R, Cui Y."
+  journal: "Energy Conversion and Management"
+  year: 2026
+  volume: 347
+  pages: "120560"
+  doi: "10.1016/j.enconman.2025.120560"
+  href: "https://doi.org/10.1016/j.enconman.2025.120560"
+  selected: false
+  selected-rank: 99
+  latest: false
+  latest-rank: 99
+  categories: [Hybrid systems, Hydropower & storage, Energy flexibility]
+
+- id: zhang-2026-water-sediment
+  title: "Water–sediment multi-objective synergetic scheduling of reservoirs considering reservoir–river coupling: A case study of the middle and lower Yellow River"
+  author: "Zhang W, Huang H, Su C, Wang P, Kong Y, Cui Y."
+  journal: "Environmental Modelling & Software"
+  year: 2026
+  volume: 202
+  pages: "106987"
+  doi: "10.1016/j.envsoft.2026.106987"
+  href: "https://doi.org/10.1016/j.envsoft.2026.106987"
+  selected: false
+  selected-rank: 99
+  latest: false
+  latest-rank: 99
+  categories: [Hydropower & storage]
+
+- id: cui-2024-capacity
+  title: "Capacity configuration of cascaded hydro-wind-photovoltaic complementary systems considering comprehensive benefits based on a synergetic-orderly framework"
+  author: "Cui Y, Su C, Yuan W, Lu L, Jurasz J."
+  journal: "Energy Conversion and Management"
+  year: 2024
+  volume: 319
+  pages: "118916"
+  doi: "10.1016/j.enconman.2024.118916"
+  href: "https://doi.org/10.1016/j.enconman.2024.118916"
+  selected: false
+  selected-rank: 99
+  latest: false
+  latest-rank: 99
+  categories: [Complementarity, Hybrid systems, Hydropower & storage, Techno-economics]

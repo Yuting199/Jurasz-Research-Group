@@ -1,0 +1,12 @@
+---
+title: "Jianyang Sun"
+description: "PhD Researcher"
+---
+
+::: {.profile-hero .profile-hero-no-image}
+::: {.profile-hero-copy}
+<p class="eyebrow">PhD Researcher</p>
+
+# Jianyang Sun
+:::
+:::

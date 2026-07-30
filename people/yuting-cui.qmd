@@ -73,15 +73,15 @@ In 2026, Yuting was a Short-Term Scientific Mission grantee in Working Group 4 o
 
 ## Selected publications
 
-1. Zhang W, Huang H, Su C, Wang P, Kong Y, Cui Y. Water–sediment multi-objective synergetic scheduling of reservoirs considering reservoir–river coupling: a case study of the middle and lower Yellow River. *Environmental Modelling & Software*. 2026;202:106987. [https://doi.org/10.1016/j.envsoft.2026.106987](https://doi.org/10.1016/j.envsoft.2026.106987).
+1. Cui Y, Jurasz J, Ming B, Su C, Canales FA. Review of sizing methodologies for hydropower-based hybrid energy systems: a techno-economic perspective. *Renewable and Sustainable Energy Reviews*. 2026;232:116778. [https://doi.org/10.1016/j.rser.2026.116778](https://doi.org/10.1016/j.rser.2026.116778).
 
-2. Yang Y, Su C, Tan Q, Han S, Zhang R, Cui Y. Short-term optimal scheduling of a cascade hydropower-wind-photovoltaic-concentrated solar power hybrid power system considering dynamic frequency security constraints and flexible load response. *Energy Conversion and Management*. 2026;347:120560. [https://doi.org/10.1016/j.enconman.2025.120560](https://doi.org/10.1016/j.enconman.2025.120560).
+2. Cui Y, Jurasz J. Trade-offs between techno-economic-environmental goals in the capacity configuration of an off-grid hybrid energy system considering long-term weather variability. *Energy Conversion and Management*. 2026;361:121578. [https://doi.org/10.1016/j.enconman.2026.121578](https://doi.org/10.1016/j.enconman.2026.121578).
 
-3. Cui Y, Jurasz J, Ming B, Su C, Canales FA. Review of sizing methodologies for hydropower-based hybrid energy systems: a techno-economic perspective. *Renewable and Sustainable Energy Reviews*. 2026;232:116778. [https://doi.org/10.1016/j.rser.2026.116778](https://doi.org/10.1016/j.rser.2026.116778).
+3. Cui Y, Su C, Yuan W, Lu L, Jurasz J. Capacity configuration of cascaded hydro-wind-photovoltaic complementary systems considering comprehensive benefits based on a synergetic-orderly framework. *Energy Conversion and Management*. 2024;319:118916. [https://doi.org/10.1016/j.enconman.2024.118916](https://doi.org/10.1016/j.enconman.2024.118916).
 
-4. Cui Y, Jurasz J. Trade-offs between techno-economic-environmental goals in the capacity configuration of an off-grid hybrid energy system considering long-term weather variability. *Energy Conversion and Management*. 2026;361:121578. [https://doi.org/10.1016/j.enconman.2026.121578](https://doi.org/10.1016/j.enconman.2026.121578).
+4. Yang Y, Su C, Tan Q, Han S, Zhang R, Cui Y. Short-term optimal scheduling of a cascade hydropower-wind-photovoltaic-concentrated solar power hybrid power system considering dynamic frequency security constraints and flexible load response. *Energy Conversion and Management*. 2026;347:120560. [https://doi.org/10.1016/j.enconman.2025.120560](https://doi.org/10.1016/j.enconman.2025.120560).
 
-5. Cui Y, Su C, Yuan W, Lu L, Jurasz J. Capacity configuration of cascaded hydro-wind-photovoltaic complementary systems considering comprehensive benefits based on a synergetic-orderly framework. *Energy Conversion and Management*. 2024;319:118916. [https://doi.org/10.1016/j.enconman.2024.118916](https://doi.org/10.1016/j.enconman.2024.118916).
+5. Zhang W, Huang H, Su C, Wang P, Kong Y, Cui Y. Water–sediment multi-objective synergetic scheduling of reservoirs considering reservoir–river coupling: a case study of the middle and lower Yellow River. *Environmental Modelling & Software*. 2026;202:106987. [https://doi.org/10.1016/j.envsoft.2026.106987](https://doi.org/10.1016/j.envsoft.2026.106987).
 
 ## Academic service
 

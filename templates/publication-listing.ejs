@@ -1,0 +1,18 @@
+```{=html}
+<ol class="list publication-list-items">
+<% for (const item of items) { %>
+  <li <%= metadataAttrs(item) %>>
+    <p>
+      <a href="<%- item.href %>" class="listing-title"><strong><%= item.title %></strong></a><br>
+      <span class="listing-author"><%= item.author %></span><br>
+      <span class="publication-citation"><em class="listing-journal"><%= item.journal %></em> <strong><%= item.volume %></strong> (<span class="listing-year"><%= item.year %></span>), <%= item.pages %>. <a href="<%- item.href %>">DOI</a></span>
+    </p>
+    <div class="publication-topics listing-categories">
+    <% for (const category of item.categories) { %>
+      <span class="publication-topic"><%= category %></span>
+    <% } %>
+    </div>
+  </li>
+<% } %>
+</ol>
+```

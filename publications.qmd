@@ -1,26 +1,58 @@
 ---
 title: "Publications"
-description: "Publications of the Jurasz Research Group."
-bibliography: publications.bib
-nocite: '@*'
-page-layout: full
+description: "Selected and latest publications of the Jurasz Research Group."
+page-layout: article
 toc: false
+listing:
+  - id: selected-publications
+    contents: publications.yml
+    template: templates/publication-listing.ejs
+    include:
+      selected: true
+    sort: "selected-rank"
+    sort-ui: false
+    filter-ui: false
+    categories: unnumbered
+    page-size: 20
+    field-types:
+      selected-rank: number
+      latest-rank: number
+      year: number
+    field-required: [title, author, journal, year, volume, pages, href, categories]
+  - id: latest-publications
+    contents: publications.yml
+    template: templates/publication-listing.ejs
+    include:
+      latest: true
+    sort: "latest-rank"
+    sort-ui: false
+    filter-ui: false
+    page-size: 20
+    field-types:
+      selected-rank: number
+      latest-rank: number
+      year: number
+    field-required: [title, author, journal, year, volume, pages, href, categories]
 ---
 
 <p class="eyebrow">Publications</p>
 
 # Research outputs
 
-This reviewed bibliography currently contains publications associated with Yuting Cui’s profile. It will grow as further group records are verified. DOI links are provided where available; the website does not use live citation counts or Google Scholar scraping.
+The group studies renewable-energy complementarity, energy droughts, hybrid systems and storage across scales. Explore representative papers and the newest verified outputs, or use the topic filters to focus both lists.
 
-## Publications {.unnumbered}
+<p class="publication-updated">Last updated: July 2026</p>
 
-::: {#refs}
+## Selected publications
+
+::: {#selected-publications}
 :::
 
-## Updating this page
+## Latest publications
 
-1. Export the reviewed group library or selected collection from Zotero as BibTeX.
-2. Review and update `publications.bib` in the repository.
-3. Run `quarto render` and check author names, years, journals and DOI links.
-4. Add a small selection of approved papers to relevant people and project pages manually.
+The latest list is ordered by recency and will be updated as new papers are formally published.
+
+::: {#latest-publications}
+:::
+
+Publication records, selections and research topics are maintained in `publications.yml`. The website does not scrape Google Scholar or display live citation counts.
