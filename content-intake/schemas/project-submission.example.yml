@@ -1,0 +1,53 @@
+schema_version: 1
+submission:
+  id: "PLACEHOLDER — generated submission ID"
+  kind: project
+  action: create
+  mode: automatic
+  submitted_by: "PLACEHOLDER — institutional identity"
+  submitted_at: "PLACEHOLDER — ISO 8601 timestamp"
+
+project:
+  id: "project-slug"
+  public: true
+  title: "PLACEHOLDER — official title"
+  acronym: ""
+  status: active
+  start_date: "PLACEHOLDER — YYYY-MM-DD or empty"
+  end_date: ""
+  description: "PLACEHOLDER — one sentence"
+  summary: "PLACEHOLDER — public summary"
+  problem: "PLACEHOLDER — problem statement"
+  approach: "PLACEHOLDER — methods and research design"
+  scientific_contribution: ""
+  practical_relevance: ""
+  lead: "PLACEHOLDER — approved public name"
+  members: []
+  funder: ""
+  grant_number: ""
+  partners: []
+  topics: []
+  related_dois: []
+  links:
+    website: ""
+    data_code: []
+    outputs: []
+  images:
+    - source_upload_id: ""
+      public_path: ""
+      alt: ""
+      caption: ""
+      credit: ""
+      rights_confirmed: false
+    - source_upload_id: ""
+      public_path: ""
+      alt: ""
+      caption: ""
+      credit: ""
+      rights_confirmed: false
+
+consent:
+  funding_partners_public: true
+  no_confidential_material: true
+  automatic_publication: true
+  confirmed_at: "PLACEHOLDER — ISO 8601 timestamp"

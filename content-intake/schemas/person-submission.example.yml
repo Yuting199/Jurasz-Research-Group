@@ -1,0 +1,45 @@
+schema_version: 1
+submission:
+  id: "PLACEHOLDER — generated submission ID"
+  kind: person
+  action: update
+  mode: automatic
+  submitted_by: "PLACEHOLDER — institutional identity"
+  submitted_at: "PLACEHOLDER — ISO 8601 timestamp"
+
+person:
+  id: "given-family"
+  public: true
+  name: "PLACEHOLDER — full name"
+  role: "PhD Researcher"
+  period: "PLACEHOLDER — optional, for example 2024–2028"
+  affiliation: "Wrocław University of Science and Technology"
+  email: "PLACEHOLDER — optional public email"
+  summary: "PLACEHOLDER — one-line research description"
+  biography: "PLACEHOLDER — approved third-person biography"
+  research_interests: []
+  methods_tools: []
+  current_research: "PLACEHOLDER — optional"
+  education: []
+  selected_dois: []
+  links:
+    orcid: ""
+    google_scholar: ""
+    researchgate: ""
+    website: ""
+    github: ""
+  portrait:
+    source_upload_id: ""
+    public_path: ""
+    alt: ""
+    credit: ""
+    rights_confirmed: false
+  cv:
+    source_upload_id: ""
+    public_path: ""
+    privacy_checked: false
+
+consent:
+  public_text: true
+  automatic_publication: true
+  confirmed_at: "PLACEHOLDER — ISO 8601 timestamp"

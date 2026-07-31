@@ -26,6 +26,18 @@ State the specific problem and why it matters.
 
 Describe methods, data and research design.
 
+## Key figures
+
+<!-- Delete either figure block when fewer than two images are needed. -->
+
+![PLACEHOLDER — meaningful description of the first rights-cleared project image.](../assets/figures/profile-placeholder.svg){fig-alt="PLACEHOLDER — replace with concise alternative text."}
+
+*PLACEHOLDER — image 1 caption and credit/source.*
+
+![PLACEHOLDER — meaningful description of the second rights-cleared project image.](../assets/figures/profile-placeholder.svg){fig-alt="PLACEHOLDER — replace with concise alternative text."}
+
+*PLACEHOLDER — image 2 caption and credit/source.*
+
 ## Contribution and practical relevance
 
 Separate scientific contribution from practical relevance. Avoid claims that cannot be supported.
@@ -33,4 +45,3 @@ Separate scientific contribution from practical relevance. Avoid claims that can
 ## People and outputs
 
 Add approved people, related publications, data, code and rights-cleared visuals.
-
